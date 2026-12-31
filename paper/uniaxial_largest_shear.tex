@@ -1,0 +1,236 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[utf8]{inputenc}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\sym}{sym}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\G}{\mathcal G}
+
+\title{The exact largest shear modulus of isotropic polycrystals for some uniaxial crystals}
+\author{Siyuan Song\\[2pt]
+\small Providence, RI 02906, USA\\
+\small\href{mailto:songsiyuanxjtu@gmail.com}{\texttt{songsiyuanxjtu@gmail.com}}}
+\date{}
+\begin{document}\maketitle
+
+\begin{abstract}
+We consider elastically isotropic polycrystals made of one uniaxial (transversely isotropic) crystal in three dimensions, with no assumption on the arrangement of the grains, and ask for their largest effective shear modulus $\mu_{\max}$. We give its exact value, below the Voigt average, for a three-parameter family of crystals that contains crystals of arbitrarily small anisotropy and in which the coupling between hydrostatic and deviatoric strain is positive, and for all uniaxial crystals in a neighbourhood of each of them (except where a condition on the constants holds with equality). The value is $g/2$, where $g$ is the positive root of a quadratic equation in the elastic constants. By an earlier paper, which has not been peer reviewed, the same formula $g/2$ gives the \emph{least} shear modulus for crystals of the same form in which this coupling is negative and not too large. It is reached, in the limit, by thin crystal layers normal to the crystal axis. The upper bound uses translations on stress fields, written in closed form. We also show where this method stops. A numerical example indicates that far outside its range the formula is false.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+A polycrystal is a composite of one crystal in different orientations. If it is elastically isotropic, it has a bulk modulus $\kappa_*$ and a shear modulus $\mu_*$. The possible pairs $(\kappa_*,\mu_*)$ in three dimensions are not known; this is part of Problem 13 in Milton's list \cite{Milton}, and Problem PC-91524 of Physics Commons \cite{PC}. The Voigt average $\mu_V$ is an upper bound for $\mu_*$. Here we find the exact largest shear modulus for some uniaxial crystals; it is smaller than $\mu_V$.
+
+\paragraph{Setting.} Let $V=\mathrm{Sym}(3)$ with the Frobenius product, $h=I/\sqrt3$, $D\subset V$ the space of trace-free matrices, $P_D$ the projection onto $D$, and $d=(3e_3\otimes e_3-I)/\sqrt6$. The crystal $C$ is a positive definite uniaxial elasticity tensor with axis $e_3$ and constants $c_{11},c_{12},c_{13},c_{33},c_{44}$ in the usual notation. Let $\G$ be the closure of the set of effective tensors of all periodic polycrystals of $C$, with any lattice of periods. We use the standard facts that $\G$ is compact, invariant under rotations, contains the laminates of its members, and contains isotropic tensors (see \cite[Section 1, Lemma 2.1]{Uni} and \cite{Bogdan}). Moreover, if $\lambda$ and $\Lambda$ are the least and the largest eigenvalue of $C$, then $\lambda\,\Id\le C_*\le\Lambda\,\Id$ for all $C_*\in\G$; for periodic polycrystals this follows from the variational principles for the energy and the complementary energy, and it is preserved by limits. An isotropic tensor has the eigenvalue $3\kappa$ on $h$ and $2\mu$ on $D$. Let $\mu_{\max}$ be the largest $\mu$ such that an isotropic tensor with shear modulus $\mu$, and any bulk modulus, lies in $\G$; it exists because the set of isotropic members of $\G$ is compact and not empty. Similarly for $\mu_{\min}$. For every uniaxial crystal let $g$ be the positive root of
+\begin{equation}\label{g}
+(3c_{33}+2c_{44})\,g^2+c_{44}(4c_{13}-c_{33})\,g-c_{44}\bigl[(7c_{11}-5c_{12})c_{33}-2c_{13}^2\bigr]=0 .
+\end{equation}
+There is exactly one, and $\G$ contains an isotropic tensor with $2\mu_*=g$ \cite[Theorem 1.1]{Uni}. The proof is recalled in Section \ref{sec:con}. Hence, for every uniaxial crystal,
+\begin{equation}\label{both} \mu_{\min}\le\tfrac12g\le\mu_{\max}. \end{equation}
+
+\paragraph{Results.} Consider the crystals that act on $D$ as a multiple of the identity, up to the coupling with $h$,
+\begin{equation}\label{fam}
+ C=A\,h\otimes h+U(h\otimes d+d\otimes h)+B\,P_D,\qquad A,B>0,\quad U^2<AB .
+\end{equation}
+
+\begin{theorem}\label{t1}
+Let $C$ be as in \eqref{fam} with $U>0$, and put $p=U/(\sqrt2B)$. The equation
+\begin{equation}\label{delta}
+ 5\delta-2\delta^2=\frac{2B(p+\delta)^2}{A+2B+4pB}
+\end{equation}
+has exactly one root $\delta$ in $(0,1)$. If
+\begin{equation}\label{range} 4p+10\delta\le15, \end{equation}
+then $\mu_{\max}=\frac12g=\frac12(1-\delta)B$. Condition \eqref{range} holds for all $A>U^2/B$ if $p\le3$, that is, if $U\le3\sqrt2\,B$.
+\end{theorem}
+For all crystals \eqref{fam} we have $\mu_V=B/2$. For instance $A=2$, $B=U=1$ gives $\mu_{\max}\approx0.48377$, while $\mu_V=0.5$ and the Reuss average is $\mu_R\approx0.41667$.
+
+For $U<0$ equation \eqref{delta}, with $p<0$, also has exactly one root in $(0,1)$, and again $g=(1-\delta)B$ (Section \ref{sec:con}); and by \cite[Theorem 1.2]{Uni}, a paper accepted by Physics Commons with the status ``AI-checked'', $\mu_{\min}=\frac12g$ if $-B/\sqrt2\le U<0$. So for $-B/\sqrt2\le U\le3\sqrt2B$, $U\ne0$, the number $g/2$ is always one end of the range of shear moduli: the lower end if $U<0$ and the upper end if $U>0$. For the other end we know no exact value in closed form.
+
+\begin{theorem}\label{t2}
+Let $C_0$ be a crystal of Theorem \ref{t1} with strict inequality in \eqref{range}. Then $\mu_{\max}=\frac12g$ for all uniaxial crystals in a neighbourhood of $C_0$ in the five-dimensional space of uniaxial tensors.
+\end{theorem}
+
+\paragraph{Limits.} Condition \eqref{range} is necessary for the method: if it fails, the translations \eqref{T} do not prove $\mu_{\max}=g/2$ (Remark \ref{rem}). It is not a condition for the statement as far as we know, but a floating-point computation (\texttt{large\_p.py}, Section \ref{sec:ver}) indicates that the formula is not true for all $U>0$. For $A=900$, $B=1$, $p=20$ it gives $2\mu_*\approx0.8214$, and inserting layers of a certain laminate of five rotated crystals instead of layers of $C$ (the argument of Section \ref{sec:con} holds for every member of $\G$ in place of $C$) gives isotropic polycrystals with $2\mu_*\approx0.8252$.
+
+\paragraph{Relation to earlier work.} The least shear modulus of uniaxial crystals is treated in \cite{Uni}, by the same construction and by translations on strain fields. For cubic crystals the largest shear modulus is $\mu_V$; this is shown in a submission of Titov \cite{Titov} to Physics Commons, which was accepted with the status ``AI-checked''. The same submission contains a description of both ends of the shear interval for every crystal by an infinite sequence of moment inequalities, and an estimate which shows that for the crystals \eqref{fam} with $U\to0$ all isotropic polycrystals have the same shear modulus up to $O(|U|^3)$. Equation \eqref{delta} agrees with this: for fixed $A,B$ it gives $\delta=\frac{U^2}{5B(A+2B)}+O(|U|^3)$, which is Titov's value. For planar polycrystals the possible pairs of moduli are known if the crystal is orthotropic \cite{ACGMR}, and for general crystals Kang \cite{Kang} announces that all corners of the known bounds are attained; Milton \cite{M21} treated two of them. The optimal bounds for the bulk modulus of three-dimensional polycrystals are due to Avellaneda and Milton \cite{AM}. Of \cite{ACGMR} and \cite{AM} we could read only the abstracts. We have not found an exact value of the largest shear modulus for a uniaxial crystal in the literature.
+
+\section{The construction}\label{sec:con}
+Let $G\in\G$, and laminate a small volume fraction $f$ of $C$ with $G$, with layer normal $e_3$. Put $J=C-G$ and $Nu=\sym(e_3\otimes u)$ for $u\in\mathbb R^3$. The effective tensor is
+\[ G+f\bigl[J-JN(N^TCN)^{-1}N^TJ\bigr]+O(f^2),\qquad N^TCN=\mathrm{diag}(c_{44},c_{44},c_{33}), \]
+uniformly for $G\in\G$. Indeed, in the exact formula the second term in the bracket has the factor $1-f$, and $N^T((1-f)C+fG)N$ in place of $N^TCN$. This matrix is at least $\lambda\,N^TN$, and the members of $\G$ are bounded by $\Lambda$. Do this successively for the images of $(C,e_3)$ under the 60 rotations of the icosahedral group, each time with the fraction $f/60$. One such round changes $G$ by $f$ times the average of the bracket over the group, up to $O(f^2)$, because the intermediate tensors lie in $\G$ and differ from $G$ by $O(f)$, and the bracket is a polynomial in $G$. This average is a polynomial in $G$, so the rounds are the steps of a one-step method for the corresponding differential equation in the space of elasticity tensors, with an error $O(f)$ on bounded time intervals on which the solution exists. All the steps lie in the compact set $\G$. So solutions that start in $\G$ stay in $\G$, and they exist for all positive times. At an isotropic $G$ the average is isotropic, because every elasticity tensor that is invariant under the icosahedral group is isotropic: such tensors decompose into harmonic parts of degree 0, 2 and 4, and the group fixes no nonzero harmonic polynomial of degree 2 or 4 (the character of the rotations by $0$, $\pm72^\circ$, $\pm144^\circ$, $\pm120^\circ$, $180^\circ$, which occur $1,12,12,20,15$ times, is $5,0,0,-1,1$ for degree 2 and $9,-1,-1,0,1$ for degree 4, with sum zero in both cases). So solutions with isotropic initial value stay isotropic. For isotropic $G$ with eigenvalue $\gamma$ on $D$, the trace over $D$ of the bracket gives
+\begin{equation}\label{ode}
+ 5\,\frac{d\gamma}{dt}=\tr_DC-5\gamma-\frac{2(c_{33}-c_{13}-\gamma)^2}{3c_{33}}-\frac{(2c_{44}-\gamma)^2}{c_{44}} ,
+\end{equation}
+and the bulk modulus does not enter. The right side is $-1/(3c_{33}c_{44})$ times the left side of \eqref{g} at $\gamma$. Since $7c_{11}-5c_{12}=(c_{11}+c_{12})+6(c_{11}-c_{12})$, and positivity of $C$ means that $c_{44}>0$, $c_{11}>c_{12}$, $c_{33}>0$ and $(c_{11}+c_{12})c_{33}>2c_{13}^2$, the left side of \eqref{g} is negative at $0$; its leading coefficient is positive. So the right side of \eqref{ode} is positive for $0\le\gamma<g$ and negative for $\gamma>g$. The initial value of $\gamma$ is at least $\lambda>0$, so $\gamma\to g$. The other eigenvalue stays bounded; along a sequence of times it converges, and the limit is an isotropic tensor in the closed set $\G$ with $2\mu_*=g$. This proves \eqref{both}.
+
+For the crystals \eqref{fam} with $B=1$ and $U\ne0$ we have $c_{44}=\frac12$, $c_{33}=\frac13(A+2+4p)$, $c_{33}-c_{13}=1+p$ and $\tr_DC=5$. With $\gamma=1-\delta$ the right side of \eqref{ode} becomes
+\[ 5\delta-2\delta^2-\frac{2(p+\delta)^2}{A+2+4p}. \]
+As a function of $\delta$ it is concave. It is negative at $\delta=0$. At $\delta=1$ it is positive, because $A>U^2=2p^2$ gives $3(A+2+4p)>6(1+p)^2$. So there is exactly one root in $(0,1)$, and $g=1-\delta$.
+
+\section{The upper bound}
+\subsection{Translations on stresses}
+Let $E_1,\dots,E_5$ be an orthonormal basis of $D$. A five-tuple of stresses, one for each load $E_i$, is an element $S$ of $V\otimes D$; the second factor is the space of loads. Write $S=h\otimes\tau+S^D$ with $\tau\in D$, $S^D\in D\otimes D$. Under simultaneous rotation $D\otimes D=\bigoplus_{L=0}^4H_L$ with $\dim H_L=2L+1$; let $P_L$ be the orthogonal projections. For $S^D=\sum_jA_j\otimes B_j$ let $\Phi(S^D)\in D$ be the trace-free part of $\sum_j\frac12(A_jB_j+B_jA_j)$. For real $t_0,\dots,t_6$ let
+\begin{equation}\label{T}
+ S\cdot TS=\sum_{L=0}^4t_L|P_LS^D|^2+t_5|\tau|^2+\tfrac2{\sqrt3}\,t_6\;\tau:\Phi(S^D).
+\end{equation}
+Since $V\otimes D$ contains the representation of degree 2 twice and those of degree $0,1,3,4$ once, these are all quadratic forms on $V\otimes D$ that are invariant under simultaneous rotation. Let $v=\sum_iE_i\otimes E_i\in H_0$; then $|v|^2=5$ and $v\cdot Tv=5t_0$. Let $Z=\{\sigma\in V:\sigma e_3=0\}$.
+
+\begin{lemma}\label{lem:upper}
+Suppose that $t_0>0$ and
+\begin{align}
+ &T\ge0\ \text{ on }\ Z\otimes D,\label{c1}\\
+ &T\le C^{-1}\otimes\Id\ \text{ on }\ V\otimes D.\label{c2}
+\end{align}
+Then $2\mu_{\max}\le1/t_0$.
+\end{lemma}
+\begin{proof}
+Since $T$ is invariant, \eqref{c1} holds with any unit vector in place of $e_3$, and \eqref{c2} holds for the crystal in every orientation. Take any periodic polycrystal with local tensor $C_z$, and let $S$ be the five-tuple of its equilibrium stresses with means $E_1,\dots,E_5$. By \eqref{c2}, $\sum_iS_i:C_z^{-1}S_i\ge S\cdot TS$ at almost every point. The mean of the left side is $\sum_iE_i:C_*^{-1}E_i$. The mean of $S$ is $v$. The other Fourier coefficients satisfy $\hat S_i(k)k=0$, because the stresses are divergence free; their real and imaginary parts contribute nonnegative terms to the mean of $S\cdot TS$. So $\sum_iE_i:C_*^{-1}E_i\ge5t_0$. The eigenvalues of all members of $\G$ are at least $\lambda>0$, so $C_*\mapsto C_*^{-1}$ is continuous on $\G$, and the inequality holds for every $C_*\in\G$. If $C_*$ is isotropic, the left side is $5/(2\mu_*)$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{t1}}\label{sec:proof}
+Dividing $C$ by $B$ divides all effective tensors by $B$ and does not change $p$ and $\delta$. So we may take $B=1$, and $U=\sqrt2p$. Put
+\[ a_1=5+6p-\delta-2p\delta,\qquad a_2=5+4p-3\delta-2p\delta,\qquad a_3=15+11p-10\delta-6p\delta, \]
+which are positive for $0<\delta<1$, and
+\begin{equation}\label{choice}
+ t_0=\frac1{1-\delta},\quad t_1=t_3=1,\quad t_2=\frac{5+p-\delta}{a_1},\quad t_4=\frac{15-10\delta-4p}{a_3},\quad t_5=-\frac{5-2\delta}{2a_2},\quad t_6=0 .
+\end{equation}
+By Lemma \ref{lem:upper} and \eqref{both} it suffices to prove \eqref{c1} and \eqref{c2}.
+
+\emph{Condition \eqref{c2}.} Let $\Delta=A-U^2>0$. Then $C^{-1}=P_D+\Delta^{-1}(h-Ud)\otimes(h-Ud)$. Let $\rho\in D$ be the contraction of $S^D$ with $d$ in the first factor. Condition \eqref{c2} says that
+\begin{equation}\label{crystal}
+ \sum_{L=0}^4(1-t_L)|P_LS^D|^2+\frac1\Delta|\tau-U\rho|^2-t_5|\tau|^2\ge0 .
+\end{equation}
+Here $t_5<0$. For given $S^D$ the minimum over $\tau$ is
+\[ \sum_{L=0}^4(1-t_L)|P_LS^D|^2+k|\rho|^2,\qquad k=\frac{U^2|t_5|}{1+|t_5|\Delta}>0 . \]
+We have $1-t_1=1-t_3=0$ and
+\begin{equation}\label{pos} 1-t_2=\frac{p(5-2\delta)}{a_1}>0,\qquad 1-t_4=\frac{3p(5-2\delta)}{a_3}>0, \end{equation}
+and only $1-t_0=-\delta/(1-\delta)$ is negative. Decompose under rotation about $e_3$. The form is block diagonal with respect to the weights $M=0,\dots,4$, and $H_0$ has weight $0$. So the blocks with $M\ge1$ are nonnegative. In the block $M=0$ each $H_L$ has one vector $f_L$, and $\rho$ is a multiple of $d$, namely $\rho=\sum_Lc_Ls_L\,d$ for $S^D=\sum_Ls_Lf_L$, where $c_L=(d\otimes d)\cdot f_L$. The numbers $c_L^2=|P_L(d\otimes d)|^2$ are $\frac15,0,\frac27,0,\frac{18}{35}$ for $L=0,\dots,4$. The components $s_1,s_3$ do not enter. On $(s_0,s_2,s_4)$ the form is $\mathrm{diag}(1-t_0,1-t_2,1-t_4)+k\,cc^T$. It is positive definite on the plane $s_0=0$, and its determinant is zero, since
+\begin{equation}\label{det} 1+k\Bigl(\frac{1}{5(1-t_0)}+\frac{2}{7(1-t_2)}+\frac{18}{35(1-t_4)}\Bigr)=0 \end{equation}
+when $A$ is expressed by \eqref{delta}; this is an identity between rational functions of $p$ and $\delta$. A form with these two properties is nonnegative. So \eqref{c2} holds. Note that \eqref{range} was not used.
+
+\emph{Condition \eqref{c1}.} The space $Z\otimes D$ has dimension 15. Let
+\begin{gather*}
+ Z_1=\mathrm{diag}(1,1,0),\quad Z_2=\mathrm{diag}(1,-1,0),\quad Z_3=2\sym(e_1\otimes e_2),\\
+ E_1'=\mathrm{diag}(1,-1,0),\quad E_2'=\mathrm{diag}(-1,-1,2),\\
+ E_3'=2\sym(e_2\otimes e_3),\quad E_4'=2\sym(e_1\otimes e_3),\quad E_5'=2\sym(e_1\otimes e_2),
+\end{gather*}
+and write $jk$ for $Z_j\otimes E_k'$. The products $jk$ split into the sets
+\[ \{11,22\},\quad\{12,21,35\},\quad\{13,23,34\},\quad\{14,24,33\},\quad\{15,32\},\quad\{25,31\}, \]
+which are orthogonal for $T$. In these bases, in the given order, the leading minors of $T$ are positive multiples of the following numbers.
+\begin{itemize}
+\item $\{11,22\}$ and $\{15,32\}$: $\;m_1/(a_1a_2a_3)$ and $m_2/(a_1a_2a_3)$, where
+\begin{align*}
+ m_1={}&225p-150\delta+510p^2-560p\delta+130\delta^2+248p^3-850p^2\delta+337p\delta^2-20\delta^3\\
+ &-356p^3\delta+428p^2\delta^2-50p\delta^3+164p^3\delta^2-64p^2\delta^3-24p^3\delta^3,\\
+ m_2={}&225p-150\delta+210p^2-485p\delta+130\delta^2-32p^3-370p^2\delta+272p\delta^2-20\delta^3\\
+ &+16p^3\delta+184p^2\delta^2-36p\delta^3-24p^2\delta^3 .
+\end{align*}
+\item $\{12,21,35\}$: with $m_0=15+8p-13\delta-4p\delta+2\delta^2$,
+\[ \frac{(p+\delta)^2m_0}{(1-\delta)a_1a_2a_3},\qquad \frac{(p+\delta)^2(15-10\delta-4p)\,m_0}{(1-\delta)a_1a_2a_3^2},\qquad 0 . \]
+\item $\{13,23,34\}$ and $\{14,24,33\}$: \[ \frac{m_3}{a_1a_2a_3},\qquad\frac{m_4}{a_1a_2a_3^2},\qquad\frac{(30+7p-20\delta-6p\delta)\,m_5}{a_1a_2a_3^2},\] where
+\begin{align*}
+ m_3={}&225p-150\delta+435p^2-635p\delta+130\delta^2+188p^3-835p^2\delta+412p\delta^2-20\delta^3\\
+ &-302p^3\delta+464p^2\delta^2-68p\delta^3+152p^3\delta^2-76p^2\delta^3-24p^3\delta^3,\\
+ m_4={}&6750p-4500\delta+14625p^2-24600p\delta+6900\delta^2+9360p^3-39320p^2\delta\\
+ &+26420p\delta^2-3200\delta^3+1736p^4-22430p^3\delta+36219p^2\delta^2-10720p\delta^3\\
+ &+400\delta^4-3980p^4\delta+19152p^3\delta^2-13596p^2\delta^3+1360p\delta^4+3284p^4\delta^2\\
+ &-6872p^3\delta^3+1724p^2\delta^4-1152p^4\delta^3+864p^3\delta^4+144p^4\delta^4,\\
+ m_5={}&450p-300\delta+645p^2-1120p\delta+260\delta^2+196p^3-1175p^2\delta+674p\delta^2-40\delta^3\\
+ &-322p^3\delta+616p^2\delta^2-100p\delta^3+160p^3\delta^2-92p^2\delta^3-24p^3\delta^3 .
+\end{align*}
+\item $\{25,31\}$: $\;(30+7p-20\delta-6p\delta)/a_3$ and $(15-10\delta-4p)/a_3$.
+\end{itemize}
+
+\emph{The range of $(p,\delta)$.} Let $0<p<\frac{15}4$; this follows from \eqref{range}, and it also holds if $p\le3$. Let $f(x)=5x-2x^2-(p+x)^2/(1+p)^2$. From \eqref{delta} and $A>2p^2$ we get $f(\delta)<0$. The function $f$ is concave, $f(1)=2$, and
+\[ f\bigl(\tfrac p{10}\bigr)=p\Bigl(\frac12-\frac p{50}-\frac{121}{100}\,\frac{p}{(1+p)^2}\Bigr)>0 , \]
+because $p/50<\frac3{40}$ and $p/(1+p)^2\le\frac14$. So $f>0$ on $[\frac p{10},1]$, and $0<\delta<\frac p{10}$. In particular $p\le3$ gives $4p+10\delta<5p\le15$, which is the last statement of the theorem.
+
+Now put $p=\frac{15}4r$ and $\delta=\frac p{10}s$ with $r,s\in[0,1]$. After this substitution $m_1,\dots,m_5$ are divisible by $r$ as polynomials in $r,s$. Each of the polynomials $m_0,\;m_1/r,\dots,m_5/r$ and $30+7p-20\delta-6p\delta$ in $r,s$ has only positive Bernstein coefficients on $[0,1]^2$; this is checked in rational arithmetic. So all numbers in the list are positive if \eqref{range} is strict, except for the one that vanishes. A symmetric $3\times3$ matrix with positive first and second leading minors and determinant zero is nonnegative. So \eqref{c1} holds if \eqref{range} is strict. If $4p+10\delta=15$, \eqref{c1} follows by continuity: the numbers $t_L$ are continuous functions of $(p,\delta)$, and the points $(p,\delta')$ with $0<\delta'<\delta$ satisfy \eqref{range} strictly and $0<\delta'<\frac p{10}$; only these inequalities were used for \eqref{c1}. This proves Theorem \ref{t1}.\qed
+
+\subsection{Neighbouring crystals, and the limit of the method}
+Let $C$ be any uniaxial crystal and $g$ the root of \eqref{g}. Let $b_i\in\mathbb R^3$ be the solution of $N^TC(E_i/g+Nb_i)=N^TE_i$; so $\epsilon_i=E_i/g+Nb_i$ and $s_i=C\epsilon_i$ are strain and stress in the crystal layers of the construction, when the stress in the surrounding isotropic tensor is $E_i$. Put $s=\sum_is_i\otimes E_i$ and $w=s-v$. Then $w\in Z\otimes D$.
+
+\begin{lemma}\label{lem:nec}
+If $T$ satisfies \eqref{c1}, \eqref{c2} and $t_0=1/g$, then
+\begin{equation}\label{slack}
+ (C^{-1}\otimes\Id-T)\,s=0,\qquad z\cdot Tw=0\ \text{ for all }z\in Z\otimes D .
+\end{equation}
+\end{lemma}
+\begin{proof}
+At $\gamma=g$ the right side of \eqref{ode} vanishes, that is, $\sum_iE_i:[J-JN(N^TCN)^{-1}N^TJ]E_i=0$ with $J=C-G$, where $G$ is the isotropic tensor of the construction, $GE_i=gE_i$. We have $Nb_i=-g^{-1}N(N^TCN)^{-1}N^TJE_i$, hence
+\[ \sum_iE_i:J\epsilon_i=\frac1g\sum_iE_i:\bigl[J-JN(N^TCN)^{-1}N^TJ\bigr]E_i=0. \]
+Moreover $E_i:G\epsilon_i=g\,E_i:\epsilon_i=1+g\,E_i:Nb_i$, so $E_i:s_i-1=E_i:J\epsilon_i+g\,E_i:Nb_i$. This gives $v\cdot w=g\sum_iE_i:Nb_i$. As $(s_i-E_i):Nb_i=0$ by continuity of traction,
+\[ s\cdot(C^{-1}\otimes\Id)s=\sum_is_i:\epsilon_i=\sum_i\Bigl(\tfrac1gs_i:E_i+E_i:Nb_i\Bigr)=\tfrac1g(5+v\cdot w)+\tfrac1gv\cdot w . \]
+On the other hand $Tv=t_0v=v/g$, so $s\cdot Ts=\frac1g(5+2v\cdot w)+w\cdot Tw$. Thus $s\cdot(C^{-1}\otimes\Id-T)s+w\cdot Tw=0$. Both terms are nonnegative, so both vanish, and a nonnegative form that vanishes at a vector has it in its kernel.
+\end{proof}
+
+\begin{lemma}\label{lem:gen}
+Put
+\begin{align*}
+ l_1&=5c_{44}(c_{12}c_{33}-c_{13}^2)-(3c_{13}+8c_{33})c_{44}g+(3c_{33}+2c_{44})g^2,\\
+ l_2&=12c_{44}(c_{12}c_{33}-c_{13}^2)-(10c_{13}+8c_{33})c_{44}g+(3c_{33}+2c_{44})g^2,\\
+ l_3&=24c_{44}(c_{12}c_{33}-c_{13}^2)-(34c_{13}-40c_{33})c_{44}g-5(3c_{33}+2c_{44})g^2.
+\end{align*}
+If $l_1l_2l_3\ne0$, then for given $t_1,t_3,t_6$ the equations \eqref{slack} have exactly one solution $t_0,t_2,t_4,t_5$. It does not depend on $t_1,t_3$. We have $t_0=1/g$; $t_2$ and $t_5$ are affine functions of $t_6$ whose coefficients are rational functions of the elastic constants and $g$ with the denominators $l_3$ and $l_2$; and
+\begin{equation}\label{t4} t_4=\frac{7}{l_1}\bigl(c_{13}c_{44}+c_{33}c_{44}-c_{33}g+c_{44}g\bigr). \end{equation}
+\end{lemma}
+\begin{proof}
+The equations are linear in $t_0,\dots,t_6$. We eliminate $c_{11}$ by \eqref{g}. A symbolic computation (Section \ref{sec:ver}) gives the solution and shows that four of the equations have, in the unknowns $t_0,t_2,t_4,t_5$ and in the normalization of the program \texttt{general\_max.py}, which prints it as ``simplest nonzero minor'', the determinant $\frac{64}{12005}\,l_1l_2l_3/(c_{33}c_{44}g)^3$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{t2}]
+As above we may take $B=1$. For $C_0$ the determinant in the proof of Lemma \ref{lem:gen} equals $-\frac{288}{35}\,\delta^3a_1a_2a_3/\bigl((1-\delta)^3(p+\delta)^3\bigr)$, so $l_1l_2l_3\ne0$ at $C_0$. In \eqref{choice} replace $t_1=t_3=1$ by $t_1=t_3=1-\varepsilon$ with a small $\varepsilon>0$ and call the form $T_0$. By Lemma \ref{lem:nec} the form \eqref{choice} satisfies \eqref{slack}; by Lemma \ref{lem:gen} its solution does not depend on $t_1,t_3$, so $T_0$ satisfies \eqref{slack} too.
+
+The kernel of $C_0^{-1}\otimes\Id-T_0$ is spanned by $s$. Indeed $1-t_L>0$ for $L=1,\dots,4$, and the argument after \eqref{pos} shows that the reduced form is positive definite for $M\ge1$ and nonnegative with a one-dimensional kernel for $M=0$; the coefficient of $|\tau|^2$ in \eqref{crystal} is positive, so the elimination of $\tau$ does not change the dimension of the kernel. The kernel contains $s$, and $s\ne0$ because $C_0^{-1}s\ne0$: its components $\epsilon_i$ differ from $E_i/g$ by matrices in the three-dimensional range of $N$, while the $E_i$ span a five-dimensional space.
+
+The kernel of $T_0$ on $Z\otimes D$ is spanned by $w$. For $t_1=t_3=1$ all blocks are positive definite except $\{12,21,35\}$, which has a one-dimensional kernel. The block $\{12,21,35\}$ does not depend on $t_1,t_3$: the trace-free part of $Z_1$ is $-\frac13E_2'$, so the $D\otimes D$ parts of $12$, $21$, $35$ are multiples of $E_k'\otimes E_k'$, which are symmetric, while $H_1$ and $H_3$ consist of antisymmetric elements of $D\otimes D$. And the other blocks remain positive definite for small $\varepsilon$. Finally $w\neq0$: otherwise $s=v$ and $C_0^{-1}E_i=E_i/g$ for all $i$, by \eqref{slack}, which is false since $U\ne0$.
+
+Now let $C$ be near $C_0$. The root $g$ of \eqref{g} is simple and depends continuously on $C$, and so do $s$ and $w$. Keep $t_1=t_3=1-\varepsilon$ and $t_6=0$ and define $t_0,t_2,t_4,t_5$ by Lemma \ref{lem:gen}. This is possible near $C_0$, because $l_1l_2l_3\ne0$ there by continuity. The form $T$ depends continuously on $C$, equals $T_0$ at $C_0$ by the uniqueness in Lemma \ref{lem:gen}, and has $t_0=1/g$. By \eqref{slack} the two forms $C^{-1}\otimes\Id-T$ and $T|_{Z\otimes D}$ have $s\ne0$ and $w\ne0$ in their kernels. At $C_0$ their other eigenvalues are positive, so this remains true near $C_0$, and \eqref{c1} and \eqref{c2} hold. Lemma \ref{lem:upper} and \eqref{both} give $\mu_{\max}=g/2$.
+\end{proof}
+
+\begin{remark}\label{rem}
+Let $C$ be as in \eqref{fam} with $B=1$, $U>0$ and $4p+10\delta>15$. Then no form \eqref{T} with $t_0=1/g$ satisfies \eqref{c1} and \eqref{c2}, and the bounds $1/t_0$ from Lemma \ref{lem:upper} stay away from $g$. By Lemmas \ref{lem:nec} and \ref{lem:gen} (the determinant is not zero, as above) it would have $t_4=(15-10\delta-4p)/a_3<0$, whatever $t_1,t_3,t_6$ are. But the vector $Z_2\otimes E_1'-Z_3\otimes E_5'\in Z\otimes D$ has the weight 4 under rotation about $e_3$ and therefore lies in $H_4$, so $T$ is negative there.
+
+To see the second statement, note that the forms $T$ with \eqref{c1} and \eqref{c2} are a compact set, which contains $T=0$. The set is closed, so we have to show that it is bounded. Let $c$ be the largest eigenvalue of $C^{-1}$. By \eqref{c2}, $T\le c\,\Id$, so $t_0,\dots,t_5\le c$. The average over all unit vectors $n$ of the projections onto $\{\sigma:\sigma n=0\}$ is $\alpha\,h\otimes h+\beta P_D$ with $\alpha=\frac23$, $\beta=\frac7{15}$. The $t_6$-term only couples $h\otimes D$ with $D\otimes D$, so it does not contribute to the traces below. So \eqref{c1} for all $n$ gives, by taking traces, $5\alpha t_5+\beta\sum_L(2L+1)t_L\ge0$, and $t_0,\dots,t_5$ are bounded below. So the trace of $T$ is bounded below. Since $c\,\Id-T\ge0$, the norm of $c\,\Id-T$ is at most its trace, so $T$ is bounded, and so is $t_6$, whose form is not zero. Hence the largest $t_0$ is attained; if it is positive, it is at most $1/g$ by Lemma \ref{lem:upper} and \eqref{both}, and it is not equal to $1/g$.
+
+Forms on $V\otimes D$ that are not invariant do not help either: if such a form satisfies \eqref{c1} for all normals and \eqref{c2} for all orientations of the crystal, then so does its average over rotations, with the same value of $v\cdot Tv$. We have not studied translations that also use a hydrostatic load.
+\end{remark}
+
+\section{Verification}\label{sec:ver}
+\subsection{Exact computations}
+These computations belong to the proofs. They use symbolic or rational arithmetic only (Python with SymPy).
+\begin{itemize}
+\item \texttt{max\_family.py}: the root of \eqref{g}, the formula for $C^{-1}$, the numbers $|P_L(d\otimes d)|^2$, the identity \eqref{det}, the blocks and minors in Section \ref{sec:proof}, and the Bernstein coefficients.
+\item \texttt{general\_max.py}: Lemma \ref{lem:gen} with its determinant, and the values on the family \eqref{fam}.
+\item \texttt{invariant\_forms.py}: a module, used by both, with the invariant forms \eqref{T}; it checks that they are invariant.
+\end{itemize}
+\subsection{Numerical experiments}
+These floating-point experiments are not part of the proofs.
+\begin{itemize}
+\item \texttt{check\_float.py} is written independently of the programs above. For about $3000$ random pairs $(p,\delta)$ with \eqref{range} the smallest eigenvalues in \eqref{c1} and \eqref{c2} were zero up to rounding. It also computes, by semidefinite programming, the largest $t_0$ allowed by the forms \eqref{T}. For $A=60$ this gives $1/t_0=g$ up to six digits for $p=3$ and $3.4$, and slightly more than $g$ for $p=3.7$ and $4$, where \eqref{range} fails.
+\item \texttt{large\_p.py} contains the laminate for $A=900$, $p=20$ mentioned in Section \ref{sec:intro}, and computes the effective tensor after many explicit lamination steps with the 60 rotations.
+\end{itemize}
+There is no formal (Lean) proof.
+
+\section*{Human and AI contributions}
+The author started the project, asked for the problem to be pursued further after the papers \cite{Uni} and its predecessor on cubic crystals, and supplied the full text of \cite{Kang}; the problem was selected from a list of open problems by an AI system. The mathematics, the programs, the literature search and the text were produced by Claude Opus 5.6 (Anthropic), used through Claude Code. The device of small averaged laminations was taken from \cite{Titov}; it may be older. A new instance of the same model, which was given only a note with Theorem \ref{t1} and its proof and no programs, recomputed the algebra with its own programs. It found no error in the theorem, but missing reasons and inexact sentences, which were corrected, and it found an example with $A=900$, $p=20$. Another new instance, which was asked to work only from the paper (without the author's name and this statement) and the programs, examined the whole paper; the automatic start-up context of this and the following instances mentioned the subject, so these reviews were not fully blind. It found no error in Theorems \ref{t1} and \ref{t2}, but an incorrect sentence in Lemma \ref{lem:gen}, an inexact one in the abstract, and missing reasons, which were corrected. A third new instance examined the passages changed after that. It found no incorrect statement, but three missing reasons and some inexact wording; the text was changed accordingly. A fourth new instance examined these changes and found further missing reasons and an omitted condition ($U\ne0$ in Section \ref{sec:con}); these were corrected. The author then gave a package with the paper (without the author's name and this statement), the programs and a list of tasks written by Claude to Gemini Neon (Google), used through its web interface. According to its report it recomputed the proofs with its own programs and ran the exact programs; two experiments did not run there because a package was missing, and it reproduced their numbers in another way. It found no error in the theorems, but an incorrect sentence on the icosahedral group, an inexact one on the polynomials $m_j$, several missing reasons, and two defects in the programs. These were corrected. A fifth new instance of Claude examined the passages changed after this report. It found no incorrect statement, but five missing reasons and two inexact wordings; these last corrections have not been reviewed. The author has not checked the proofs, the programs or the text. The paper has not been peer reviewed. The author takes responsibility for the content.
+
+
+\begin{thebibliography}{99}
+\bibitem{ACGMR} M. Avellaneda, A. V. Cherkaev, L. V. Gibiansky, G. W. Milton, M. Rudelson, A complete characterization of the possible bulk and shear moduli of planar polycrystals, \emph{J. Mech. Phys. Solids} (1996), \href{https://doi.org/10.1016/0022-5096(96)00018-X}{doi:10.1016/0022-5096(96)00018-X}.
+\bibitem{AM} M. Avellaneda, G. W. Milton, Optimal bounds on the effective bulk modulus of polycrystals, \emph{SIAM J. Appl. Math.} (1989), \href{https://doi.org/10.1137/0149048}{doi:10.1137/0149048}.
+\bibitem{Bogdan} P. Bogdan, On fourteen problems in the theory of composites, preprint, \href{https://arxiv.org/abs/2611.29402v3}{arXiv:2611.29402v3} (2026).
+\bibitem{Kang} S. Kang, Every corner of the bounds on the bulk and shear moduli of planar polycrystals is attained, preprint, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25523381}{doi:10.5281/zenodo.25523381}.
+\bibitem{Milton} G. W. Milton, Some open problems in the theory of composites, preprint, \href{https://arxiv.org/abs/2008.03394}{arXiv:2008.03394} (2020).
+\bibitem{M21} G. W. Milton, Planar polycrystals with extremal bulk and shear moduli, \emph{J. Mech. Phys. Solids} (2021), \href{https://doi.org/10.1016/j.jmps.2021.104601}{doi:10.1016/j.jmps.2021.104601}, \href{https://arxiv.org/abs/2002.08788}{arXiv:2002.08788}.
+\bibitem{PC} Physics Commons, Problem PC-91524, What are the sharp shear bounds at fixed bulk modulus for isotropic polycrystals in three dimensions?, \url{https://openrsi.foundation/openrsi-physics/commons/p/PC-091524/}.
+\bibitem{Uni} S. Song, The exact least shear modulus of isotropic polycrystals for some uniaxial crystals, submission to Physics Commons, accepted, status ``AI-checked'' (2026), \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/15734}, \url{https://github.com/ssong26/Uniaxial_Polycrystal_Shear/tree/v1.0.0}.
+\bibitem{Titov} D. Titov, Exact cubic upper shear endpoint, a strict lower improvement and a coupled-block enclosure (partial), submission to Physics Commons, accepted, status ``AI-checked'' (2026), \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/15536}.
+\end{thebibliography}
+\end{document}

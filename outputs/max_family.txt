@@ -1,0 +1,19 @@
+1 ok: g=1-d is the construction
+2 table {0: [1/5, 0, 2/7, 0, 18/35], 1: [0, 3/10, 1/14, 1/5, 3/7], 2: [0, 0, 2/7, 1/2, 3/14]}
+2 ok: inverse, zero of the M=0 block
+3 ok: signs at one point; 13 factors
+  assumption factor -10*d - 4*p + 15
+  >0: -2*d*p - 3*d + 4*p + 5  min coefficient 5
+  >0: -2*d*p - d + 6*p + 5  min coefficient 5
+  >0: -24*d**3*p**2 - 36*d**3*p - 20*d**3 + 184*d**2*p**2 + 272*d**2*p + 130*d**2 + 16*d*p**3 - 370*d*p**2 - 485*d*p - 150*d - 32*p**3 + 210*p**2 + 225*p  min coefficient 16107/256
+  >0: -24*d**3*p**3 - 64*d**3*p**2 - 50*d**3*p - 20*d**3 + 164*d**2*p**3 + 428*d**2*p**2 + 337*d**2*p + 130*d**2 - 356*d*p**3 - 850*d*p**2 - 560*d*p - 150*d + 248*p**3 + 510*p**2 + 225*p  min coefficient 210
+  >0: -24*d**3*p**3 - 76*d**3*p**2 - 68*d**3*p - 20*d**3 + 152*d**2*p**3 + 464*d**2*p**2 + 412*d**2*p + 130*d**2 - 302*d*p**3 - 835*d*p**2 - 635*d*p - 150*d + 188*p**3 + 435*p**2 + 225*p  min coefficient 210
+  >0: -24*d**3*p**3 - 92*d**3*p**2 - 100*d**3*p - 40*d**3 + 160*d**2*p**3 + 616*d**2*p**2 + 674*d**2*p + 260*d**2 - 322*d*p**3 - 1175*d*p**2 - 1120*d*p - 300*d + 196*p**3 + 645*p**2 + 450*p  min coefficient 420
+  >0: -6*d*p - 10*d + 11*p + 15  min coefficient 15
+  >0: -6*d*p - 20*d + 7*p + 30  min coefficient 30
+  >0: 1 - d  min coefficient 5/8
+  >0: 144*d**4*p**4 + 864*d**4*p**3 + 1724*d**4*p**2 + 1360*d**4*p + 400*d**4 - 1152*d**3*p**4 - 6872*d**3*p**3 - 13596*d**3*p**2 - 10720*d**3*p - 3200*d**3 + 3284*d**2*p**4 + 19152*d**2*p**3 + 36219*d**2*p**2 + 26420*d**2*p + 6900*d**2 - 3980*d*p**4 - 22430*d*p**3 - 39320*d*p**2 - 24600*d*p - 4500*d + 1736*p**4 + 9360*p**3 + 14625*p**2 + 6750*p  min coefficient 6300
+  >0: 2*d**2 - 4*d*p - 13*d + 8*p + 15  min coefficient 15
+  >0: d + p  min coefficient 1
+5 ok
+ALL EXACT CHECKS PASSED

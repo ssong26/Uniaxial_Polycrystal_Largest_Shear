@@ -1,0 +1,4 @@
+formula g = 0.821382, fixed point with layers of the laminate = 0.825219
+layer fraction 0.02 eigenvalues on D between 0.809542 and 0.837632
+layer fraction 0.005 eigenvalues on D between 0.823701 and 0.826711
+layer fraction 0.001 eigenvalues on D between 0.825079 and 0.825376
